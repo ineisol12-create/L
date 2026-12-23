@@ -1,0 +1,1 @@
+import type {Metadata} from "next";import "./globals.css";export const metadata:Metadata={title:"CLIP//MONEY — YouTube Clip Studio",description:"Discover Creative Commons YouTube videos, prepare licensed clips and publish Instagram Reels."};export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body>{children}</body></html>}
